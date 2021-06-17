@@ -46,10 +46,5 @@ https://www.postman.com/
 
 7) Estava utilizando o zabbix e o google para realizar o monitoramento, porém estou analisando o grafana
 
-# Arquitetura dos testes:
-
-
-
-1) E
 
 
