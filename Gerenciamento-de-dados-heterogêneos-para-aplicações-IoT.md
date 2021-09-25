@@ -1,12 +1,5 @@
 Iniciando o sistema
 
-1) Abrir o prompt de comando e entrar na pasta C:\Angular\heliot digitar ng serve
-
-2) Abrir outro prompt entrar na pasta C:\Program Files\MongoDB\Server\4.4\bin digitar mongod --dbpath C:\javamongodb\data
-
-3) Abrir outro prompt e digitar C:\Program Files\MongoDB\Server\4.4\bin executar o comando mongo
-
-
 Obs.: O nome do sistema é Heliot acrônimo para Heterogeneity less in IoT - obviamente é um nome muito ambicioso para o que o sistema se propõe mas ficou um nome legal...
 
 Abrir o prompt de comando e entrar na pasta C:\Angular\heliot digitar ng serve
@@ -17,7 +10,10 @@ Abrir outro prompt e digitar C:\Program Files\MongoDB\Server\4.4\bin executar o 
 
 Executar o sistema heliot2 que fará a ligação do frontend com o backend no eclipse. Para isso procure a classe Application e clique com o botão direito run as Java Application. Para visualizar a página web acesse: http://localhost:4200/agentlogs
 
-Heliot
+
+![Heliot](https://user-images.githubusercontent.com/9336800/126373749-b9eebe64-8561-47ae-a9ca-8f4a88b932c4.png)
+
+
 
 Logar nas vms: vm1: 177.104.61.126 em que está o servidor LoRA para geração de dados em formato base64
 
@@ -29,7 +25,7 @@ docker-compose up -d
 
 root@sense:/home/ubuntu/lorac# docker ps
 
-dockerPS
+![docker ps](https://user-images.githubusercontent.com/9336800/126373347-31cad8a8-75ab-4147-862c-fb34bb68d39b.png)
 
 vm2: 177.104.61.27 em que estão os IoT Agents LoRa, UL, Json, XML, etc
 
@@ -41,7 +37,9 @@ docker-compose up -d
 
 root@renatoteste:/home/ubuntu/testes/swamp-iot-agent# docker ps
 
-dockerPS2
+
+
+![docker ps2](https://user-images.githubusercontent.com/9336800/126373445-f6c9e7de-338e-45b0-9b24-ba2872bceda1.png)
 
 Executar o IoT Redirector. Entre no projeto paho-publish-subscribe-master e procure a classe Subscriber e execute como java application. Ao executar uma mensagem será mostrada: Subscriber is now listening to #
 
@@ -50,7 +48,8 @@ Executar o Node-Red para simulação via docker. O fluxo utilizado pode ser enco
 Estava utilizando o zabbix e o google para realizar o monitoramento, porém estou analisando o grafana: http://177.104.61.27:3003/login
 
 Arquitetura dos testes
-ArquiteturaDosTestes
+
+![ArquiteturaDosTestes](https://user-images.githubusercontent.com/9336800/122453049-4d9f9680-cf80-11eb-88ac-abeacc6a8611.png)
 
 São utilizadas 2 máquinas virtuais: vm2: 177.104.61.27 em que estão os IoT Agents LoRa, UL, Json, XML, etc
 
