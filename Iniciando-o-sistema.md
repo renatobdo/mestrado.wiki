@@ -1,5 +1,3 @@
-## Iniciando o sistema
-
 Obs.: O nome do sistema é Heliot acrônimo para Heterogeneity less in IoT - obviamente é um nome muito ambicioso para o que o sistema se propõe mas ficou um nome legal...
 
 Abrir o prompt de comando e entrar na pasta C:\Angular\heliot digitar ng serve
