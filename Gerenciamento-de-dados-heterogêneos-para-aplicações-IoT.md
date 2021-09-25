@@ -1,4 +1,4 @@
-## # Iniciando o sistema
+## Iniciando o sistema
 
 Obs.: O nome do sistema é Heliot acrônimo para Heterogeneity less in IoT - obviamente é um nome muito ambicioso para o que o sistema se propõe mas ficou um nome legal...
 
@@ -47,7 +47,7 @@ Executar o Node-Red para simulação via docker. O fluxo utilizado pode ser enco
 
 Estava utilizando o zabbix e o google para realizar o monitoramento, porém estou analisando o grafana: http://177.104.61.27:3003/login
 
-## # Arquitetura dos testes
+## Arquitetura dos testes
 
 ![ArquiteturaDosTestes](https://user-images.githubusercontent.com/9336800/122453049-4d9f9680-cf80-11eb-88ac-abeacc6a8611.png)
 
@@ -61,7 +61,7 @@ docker-compose.yml https://github.com/renatobdo/heliot/blob/master/docker-compos
 
 2 notebooks foram utilizados um com Ubuntu e outro com o Windows 10. No Ubuntu foi instalado o Node-Red e no Windows 10 o Iot Redirector e o Heliot.
 
-## # Cenário dos testes
+## Cenário dos testes
 
 https://docs.google.com/spreadsheets/d/1NVP1pvPBCw29xQ5PDzMr0tMPG5Xhfww95qH1ZccwvqY/edit?usp=sharing
 
